@@ -122,3 +122,10 @@ matrix_element_admin_enabled: true
 ##############
 matrix_rtc_enabled: true
 
+##########
+# Maubot #
+##########
+matrix_bot_maubot_enabled: true
+# `pwgen -s 64 1`
+matrix_bot_maubot_initial_password: "{{ vault_matrix_bot_maubot_initial_password }}"
+matrix_bot_maubot_admins: "{{ vault_matrix_bot_maubot_admins }}"
