@@ -129,3 +129,11 @@ matrix_bot_maubot_enabled: true
 # `pwgen -s 64 1`
 matrix_bot_maubot_initial_password: "{{ vault_matrix_bot_maubot_initial_password }}"
 matrix_bot_maubot_admins: "{{ vault_matrix_bot_maubot_admins }}"
+
+############
+# Draupnir #
+############
+matrix_bot_draupnir_enabled: true
+matrix_bot_draupnir_password: "{{ vault_matrix_bot_draupnir_password }}"
+matrix_bot_draupnir_config_managementRoom: "{{ vault_matrix_bot_draupnir_config_managementRoom }}"
+matrix_bot_draupnir_login_native: true
