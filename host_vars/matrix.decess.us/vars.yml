@@ -68,7 +68,7 @@ matrix_playbook_public_matrix_federation_api_traefik_entrypoint_config_custom:
 # Synapse #
 ###########
 matrix_synapse_workers_enabled: true
-matrix_synapse_workers_preset: one-of-each
+matrix_synapse_workers_preset: specialized-workers
 
 #################
 # Synapse Admin #
