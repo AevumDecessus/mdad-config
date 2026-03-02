@@ -14,6 +14,10 @@ matrix_homeserver_container_network: 'matrix'
 matrix_addons_container_network: 'matrix-addons'
 matrix_monitoring_container_network: 'matrix-monitoring'
 matrix_static_files_container_labels_base_domain_enabled: true
+matrix_static_files_file_matrix_support_enabled: true
+matrix_static_files_file_matrix_support_property_m_contacts:
+  - matrix_id: "@aevum:{{ matrix_domain }}"
+    role: m.role.admin
 matrix_domain: decess.us
 
 # The Matrix homeserver software to install.
