@@ -37,6 +37,7 @@ devture_systemd_docker_base_ipv6_enabled: true
 # A Postgres password to use for the superuser Postgres user (called `matrix` by default).
 # `pwgen -s 64 1`
 postgres_connection_password: "{{ vault_postgres_connection_password }}"
+postgres_backup_enabled: true
 
 #################
 # Coturn Server #
